@@ -15,9 +15,9 @@ import {
 
 const profile = {
   name: 'Hamza Naseer',
-  email: 'hamzanaseersolutions@gmail.com',
-  phone: '+92 302 0052069',
-  whatsapp: 'https://wa.me/923020052069',
+  email: 'hamzanaseer2000@gmail.com',
+  phone: '+92 3215147976',
+  whatsapp: 'https://wa.me/923215147976',
   location: 'Available worldwide',
   github: 'https://github.com/',
   linkedin: 'https://linkedin.com/',
